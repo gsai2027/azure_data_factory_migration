@@ -1,0 +1,25 @@
+{
+	"name": "Event_trigger_manual_files",
+	"properties": {
+		"annotations": [],
+		"runtimeState": "Started",
+		"pipelines": [
+			{
+				"pipelineReference": {
+					"referenceName": "Event_trigger",
+					"type": "PipelineReference"
+				}
+			}
+		],
+		"type": "BlobEventsTrigger",
+		"typeProperties": {
+			"blobPathBeginsWith": "/event-trigger-input/blobs/",
+			"blobPathEndsWith": ".csv",
+			"ignoreEmptyBlobs": true,
+			"scope": "/subscriptions/9d41b705-1c3f-41ff-b500-2ed40f9cd73b/resourceGroups/rgdevcheronproject/providers/Microsoft.Storage/storageAccounts/saicsvtoadlssource",
+			"events": [
+				"Microsoft.Storage.BlobCreated"
+			]
+		}
+	}
+}

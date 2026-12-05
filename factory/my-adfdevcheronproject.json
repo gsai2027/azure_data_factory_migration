@@ -1,0 +1,16 @@
+{
+	"name": "my-adfdevcheronproject",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "9e641b6c-23f0-4bee-b805-619b02574a24",
+		"tenantId": "63d07e95-84ee-4549-ac28-15968c0d5385"
+	}
+}
