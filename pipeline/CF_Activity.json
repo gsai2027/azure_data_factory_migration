@@ -109,7 +109,10 @@
 							"outputs": [
 								{
 									"referenceName": "DS_METADATA_FOR_SINK_CF",
-									"type": "DatasetReference"
+									"type": "DatasetReference",
+									"parameters": {
+										"FileName": "@item().name"
+									}
 								}
 							]
 						}
