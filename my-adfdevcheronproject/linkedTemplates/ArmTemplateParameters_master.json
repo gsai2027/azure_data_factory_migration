@@ -1,0 +1,204 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "my-adfdevcheronproject"
+		},
+		"GETMETADATA_LS_accountKey": {
+			"value": ""
+		},
+		"LS_CF_accountKey": {
+			"value": ""
+		},
+		"LS_CPY_SINK_ADLS_accountKey": {
+			"value": ""
+		},
+		"LS_DESTINATION_MULTIPLE_accountKey": {
+			"value": ""
+		},
+		"LS_EventTrigger_source_accountKey": {
+			"value": ""
+		},
+		"LS_Event_trigger_sink_accountKey": {
+			"value": ""
+		},
+		"LS_FOR_CF_accountKey": {
+			"value": ""
+		},
+		"LS_GETMETADATA1_CF_accountKey": {
+			"value": ""
+		},
+		"LS_GETMETADATA_CF_accountKey": {
+			"value": ""
+		},
+		"LS_GETMETA_CF_accountKey": {
+			"value": ""
+		},
+		"LS_GITHUB_KEY_accountKey": {
+			"value": ""
+		},
+		"LS_METADATA_FOR_CF_accountKey": {
+			"value": ""
+		},
+		"LS_META_CF_accountKey": {
+			"value": ""
+		},
+		"LS_SINK_CF_accountKey": {
+			"value": ""
+		},
+		"LS_SINK_MULTIPLE_accountKey": {
+			"value": ""
+		},
+		"LS_SINK_PARQ_accountKey": {
+			"value": ""
+		},
+		"LS_SINK_RESTAPI_accountKey": {
+			"value": ""
+		},
+		"LS_SOURCE_CSV_accountKey": {
+			"value": ""
+		},
+		"LS_SOURCE_CSV1_accountKey": {
+			"value": ""
+		},
+		"LS_SOURCE_MULTIPLE_accountKey": {
+			"value": ""
+		},
+		"LS_SOURCE_MULTIPLE1_accountKey": {
+			"value": ""
+		},
+		"LS_SQL_ADLS_password": {
+			"value": ""
+		},
+		"LS_SQL_CPY_ADLS_password": {
+			"value": ""
+		},
+		"LS_SRC_SQLSERVER_ADLS_password": {
+			"value": ""
+		},
+		"LS_STDPROC_password": {
+			"value": ""
+		},
+		"LS_TEST_META_accountKey": {
+			"value": ""
+		},
+		"LS_Trail_lookup_accountKey": {
+			"value": ""
+		},
+		"GETMETADATA_LS_properties_typeProperties_url": {
+			"value": "https://saiadlsdestexcl.dfs.core.windows.net/"
+		},
+		"LS_CF_properties_typeProperties_url": {
+			"value": "https://saiadlsdestexcl.dfs.core.windows.net/"
+		},
+		"LS_CPY_SINK_ADLS_properties_typeProperties_url": {
+			"value": "https://saiadlsdestexcl.dfs.core.windows.net/"
+		},
+		"LS_DESTINATION_MULTIPLE_properties_typeProperties_url": {
+			"value": "https://saiadlsdestexcl.dfs.core.windows.net/"
+		},
+		"LS_EventTrigger_source_properties_typeProperties_url": {
+			"value": "https://saicsvtoadlssource.dfs.core.windows.net/"
+		},
+		"LS_Event_trigger_sink_properties_typeProperties_url": {
+			"value": "https://saiadlsdestexcl.dfs.core.windows.net/"
+		},
+		"LS_FOR_CF_properties_typeProperties_url": {
+			"value": "https://saicsvtoadlssource.dfs.core.windows.net/"
+		},
+		"LS_GETMETADATA1_CF_properties_typeProperties_url": {
+			"value": "https://saicsvtoadlssource.dfs.core.windows.net/"
+		},
+		"LS_GETMETADATA_CF_properties_typeProperties_url": {
+			"value": "https://saicsvtoadlssource.dfs.core.windows.net/"
+		},
+		"LS_GETMETA_CF_properties_typeProperties_url": {
+			"value": "https://saiadlsdestexcl.dfs.core.windows.net/"
+		},
+		"LS_GITHUB_KEY_properties_typeProperties_url": {
+			"value": "https://saicsvtoadlsource.dfs.core.windows.net"
+		},
+		"LS_METADATA_FOR_CF_properties_typeProperties_url": {
+			"value": "https://saiadlsdestexcl.dfs.core.windows.net/"
+		},
+		"LS_META_CF_properties_typeProperties_url": {
+			"value": "https://saiadlsdestexcl.dfs.core.windows.net/"
+		},
+		"LS_SINK_CF_properties_typeProperties_url": {
+			"value": "https://saicsvtoadlssource.dfs.core.windows.net/"
+		},
+		"LS_SINK_MULTIPLE_properties_typeProperties_url": {
+			"value": "https://saiadlsdestexcl.dfs.core.windows.net/"
+		},
+		"LS_SINK_PARQ_properties_typeProperties_url": {
+			"value": "https://saiadlsdestexcl.dfs.core.windows.net/"
+		},
+		"LS_SINK_RESTAPI_properties_typeProperties_url": {
+			"value": "https://saiadlsdestexcl.dfs.core.windows.net/"
+		},
+		"LS_SOURCE_CSV_properties_typeProperties_url": {
+			"value": "https://saiadlsdestexcl.dfs.core.windows.net/"
+		},
+		"LS_SOURCE_CSV1_properties_typeProperties_url": {
+			"value": "https://saicsvtoadlssource.dfs.core.windows.net/"
+		},
+		"LS_SOURCE_MULTIPLE_properties_typeProperties_url": {
+			"value": "https://saicsvtoadlssource.dfs.core.windows.net/"
+		},
+		"LS_SOURCE_MULTIPLE1_properties_typeProperties_url": {
+			"value": "https://saicsvtoadlssource.dfs.core.windows.net/"
+		},
+		"LS_SQL_ADLS_properties_typeProperties_server": {
+			"value": "localhost\\SQLEXPRESS"
+		},
+		"LS_SQL_ADLS_properties_typeProperties_database": {
+			"value": "AdventureWorks2022"
+		},
+		"LS_SQL_ADLS_properties_typeProperties_userName": {
+			"value": "sa"
+		},
+		"LS_SQL_CPY_ADLS_properties_typeProperties_server": {
+			"value": "localhost\\SQLEXPRESS"
+		},
+		"LS_SQL_CPY_ADLS_properties_typeProperties_database": {
+			"value": "AdventureWorks2022"
+		},
+		"LS_SQL_CPY_ADLS_properties_typeProperties_userName": {
+			"value": "sa"
+		},
+		"LS_SRC_SQLSERVER_ADLS_properties_typeProperties_server": {
+			"value": ".\\SQLEXPRESS"
+		},
+		"LS_SRC_SQLSERVER_ADLS_properties_typeProperties_database": {
+			"value": "Trail_copy_data"
+		},
+		"LS_SRC_SQLSERVER_ADLS_properties_typeProperties_userName": {
+			"value": "sai"
+		},
+		"LS_STDPROC_properties_typeProperties_server": {
+			"value": ".\\SQLEXPRESS"
+		},
+		"LS_STDPROC_properties_typeProperties_database": {
+			"value": "AdventureWorks2022"
+		},
+		"LS_STDPROC_properties_typeProperties_userName": {
+			"value": "sa"
+		},
+		"LS_TEST_META_properties_typeProperties_url": {
+			"value": "https://saiadlsdestexcl.dfs.core.windows.net/"
+		},
+		"LS_Trail_lookup_properties_typeProperties_url": {
+			"value": "https://saiadlsdestexcl.dfs.core.windows.net/"
+		},
+		"Event_trigger_manual_files_properties_typeProperties_scope": {
+			"value": "/subscriptions/9d41b705-1c3f-41ff-b500-2ed40f9cd73b/resourceGroups/rgdevcheronproject/providers/Microsoft.Storage/storageAccounts/saicsvtoadlssource"
+		},
+		"containerUri": {
+			"value": ""
+		},
+		"containerSasToken": {
+			"value": ""
+		}
+	}
+}
